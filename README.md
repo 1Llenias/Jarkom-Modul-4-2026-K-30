@@ -7,18 +7,18 @@
 
 ---
 
+## Spreadsheets Link:
+
 ```c
 https://docs.google.com/spreadsheets/d/1NO2DN4FA0V7PDab20z8hqhTlwKSyTAtd/edit?gid=804295383#gid=804295383
 ```
 ---
 
-## VLSM
+## VLSM - GNS3
 
-![](gambar/rute.png)
-![](gambar/ip_vlsm.png)
-
-
+![](assets/rute.png)
+![](assets/ip_vlsm.png)
 
 ---
 
-## CIDR
+## CIDR - CPT

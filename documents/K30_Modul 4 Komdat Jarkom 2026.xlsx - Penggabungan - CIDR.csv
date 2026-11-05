@@ -1,0 +1,70 @@
+Penggabungan,,,,,,
+,,,,,,
+,Tahap 1,,,,,
+,Subnet,Gabungan dari,,,,Netmask Akhir
+,,1,,2,,
+,,Subnet,Netmask,Subnet,Netmask,
+,B1,A24,/27,A23,/30,/26
+,B2,A21,/29,A22,/30,/28
+,B3,A19,/26,A20,/30,/25
+,B4,A17,/25,A18,/30,/24
+,B5,A5,/29,A6,/30,/28
+,B6,A4,/23,A3,/26,/22
+,B7,A15,/23,A16,/30,/22
+,B8,A11,/24,A12,/26,/23
+,B9,A10,/30,A14,/30,/29
+,B10,A9,/25,A8,/30,/24
+,,,,,,
+,Tahap 2,,,,,
+,Subnet,Gabungan dari,,,,Netmask Akhir
+,,1,,2,,
+,,Subnet,Netmask,Subnet,Netmask,
+,C1,B1,/26,A25,/26,/25
+,C2,A7,/22,B5,/28,/21
+,C3,B8,/23,A13,/24,/22
+,C4,B9,/29,A2,/29,/28
+,C5,B6,/22,A1,/22,/21
+,,,,,,
+,Tahap 3,,,,,
+,Subnet,Gabungan dari,,,,Netmask Akhir
+,,1,,2,,
+,,Subnet,Netmask,Subnet,Netmask,
+,D1,C1,/25,B2,/28,/24
+,D2,C3,/22,C4,/28,/21
+,,,,,,
+,Tahap 4,,,,,
+,Subnet,Gabungan dari,,,,Netmask Akhir
+,,1,,2,,
+,,Subnet,Netmask,Subnet,Netmask,
+,E1,D1,/24,B3,/25,/23
+,E2,D2,/21,C5,/21,/20
+,,,,,,
+,Tahap 5,,,,,
+,Subnet,Gabungan dari,,,,Netmask Akhir
+,,1,,2,,
+,,Subnet,Netmask,Subnet,Netmask,
+,F1,E1,/23,B4,/24,/22
+,,,,,,
+,Tahap 6,,,,,
+,Subnet,Gabungan dari,,,,Netmask Akhir
+,,1,,2,,
+,,Subnet,Netmask,Subnet,Netmask,
+,G1,F1,/22,B7,/22,/21
+,,,,,,
+,Tahap 7,,,,,
+,Subnet,Gabungan dari,,,,Netmask Akhir
+,,1,,2,,
+,,Subnet,Netmask,Subnet,Netmask,
+,H1,G1,/21,C2,/21,/20
+,,,,,,
+,Tahap 8,,,,,
+,Subnet,Gabungan dari,,,,Netmask Akhir
+,,1,,2,,
+,,Subnet,Netmask,Subnet,Netmask,
+,I1,H1,/20,E2,/20,/19
+,,,,,,
+,Tahap 9,,,,,
+,Subnet,Gabungan dari,,,,Netmask Akhir
+,,1,,2,,
+,,Subnet,Netmask,Subnet,Netmask,
+,J1,I1,/19,B10,/24,/18

@@ -1,0 +1,27 @@
+Nama Subnet,Rute,Jumlah IP,Netmask
+A1,Cyberia > Wired > Switch2 > Psyche > Switch3 > Karl & Lin,1022,/22
+A2,Cyberia > Wired > Switch2,6,/29
+A3,Cyberia > Wired > Switch2 > Copland > Juri,62,/26
+A4,Cyberia > Wired > Switch2 > Copland > Switch4,510,/23
+A5,Cyberia > Wired > Switch2 > Schumann > Akashic,6,/29
+A6,Cyberia > Wired > Switch2 > Schumann > Accela,2,/30
+A7,Cyberia > Wired > Switch2 > Schumann > Accela > Switch5,1022,/22
+A8,Cyberia > Wired,2,/30
+A9,Cyberia > Switch1 > JJ & MyuMyu,126,/25
+A10,Cyberia > Wired > Navi,2,/30
+A11,Cyberia > Wired > Navi > Switch6,254,/24
+A12,Cyberia > Wired > Navi > Switch7 > Taro,62,/26
+A13,Cyberia > Wired > Navi > Switch8 > Yasuo & Miho & Kuma,254,/24
+A14,Cyberia > Wired > Tachibana,2,/30
+A15,Cyberia > Wired > Tachibana > Switch9 > Collective & Ghost,510,/23
+A16,Cyberia > Wired > Tachibana > Deus,2,/30
+A17,Cyberia > Wired > Tachibana > Deus > Switch10 > Lilith & Specter,126,/25
+A18,Cyberia > Wired > Tachibana > Deus > Protocol7,2,/30
+A19,Cyberia > Wired > Tachibana > Deus > Protocol7 > Switch11 > Chisa & Hodgeson,62,/26
+A20,Cyberia > Wired > Tachibana > Deus > Protocol7 > Knights,2,/30
+A21,Cyberia > Wired > Tachibana > Deus > Protocol7 > Knights > Eiri,6,/29
+A22,Cyberia > Wired > Tachibana > Deus > Protocol7 > Knights > Phantoma,2,/30
+A23,Cyberia > Wired > Tachibana > Deus > Protocol7 > Knights > Phantoma > Shibuya,2,/30
+A24,Cyberia > Wired > Tachibana > Deus > Protocol7 > Knights > Phantoma > Switch12 > Semi,30,/27
+A25,Cyberia > Wired > Tachibana > Deus > Protocol7 > Knights > Phantoma > Shibuya > Switch13 > Lain & Mika,62,/26
+Total,,4138,/...
