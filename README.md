@@ -7,7 +7,17 @@
 
 ---
 
+```c
+https://docs.google.com/spreadsheets/d/1NO2DN4FA0V7PDab20z8hqhTlwKSyTAtd/edit?gid=804295383#gid=804295383
+```
+---
+
 ## VLSM
+
+![](gambar/rute.png)
+![](gambar/ip_vlsm.png)
+
+
 
 ---
 
