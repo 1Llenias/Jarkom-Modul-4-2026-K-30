@@ -16,10 +16,23 @@ https://docs.google.com/spreadsheets/d/1NO2DN4FA0V7PDab20z8hqhTlwKSyTAtd/edit?gi
 
 ## VLSM - GNS3
 
-![](assets/rute.png)
-![](assets/ip_vlsm.png)
+Bagian ini menjelaskan "How to configure IP Address using VLSM method". 
+Dari topologi yang diberikan
+![Topologi CIDR](assets/topologi-cidr.png)
+(abaikan lingkaran penggabungannya CIDR)
 
----
+kita bisa melakukan step by step:
+1. list semua kebutuhan IP di jaringan
+![](assets/rute.png)
+2. urutkan listed IP dari yang terbesar hingga terkecil
+![](assets/ip_vlsm.png)
+3. petakan ip untuk Broadcast, NID, dan range IP nya
+4. masukkan ip ke tiap node, dan untuk leaf node kita representasikan biggest ip nya
+- `script/vlsm/konektivitas.sh`
+- beserta nameserver 8.8.8.8 agar bisa terhubung ke NAT
+- iptables, dll
+5. cek ip tiap node dengan ip -br a -> catat dan muat ke script bash
+6. cek konektivitas dengan menjalankan ping.sh ke tiap node, dan cek jangan ada yang failed 
 
 ## CIDR - Cisco Packet Tracer
 
